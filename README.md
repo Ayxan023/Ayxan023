@@ -1,6 +1,6 @@
 ### Hi, I'm Aykhan 👋
 
-I've been writing code since 2021, when I started with Java, Spring Boot and Angular. These days I build full web apps from start to finish, small browser extensions, and tools that make AI coding assistants part of my daily workflow.
+I'm a student at Harbin Institute of Technology in Harbin, China. I've been writing code since 2021, when I started with Java, Spring Boot and Angular. Most of what I build is a hobby: full web apps from start to finish, small browser extensions, and tools that make AI coding assistants part of my daily workflow.
 
 #### 🛠️ What I build
 
@@ -18,6 +18,7 @@ I've been writing code since 2021, when I started with Java, Spring Boot and Ang
 
 #### 🌱 Right now
 
+- Studying at Harbin Institute of Technology
 - Growing and polishing my online store
 - Letting AI agents handle more of the routine parts of coding
 - Writing tests so my projects stay reliable
