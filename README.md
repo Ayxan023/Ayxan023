@@ -1,16 +1,19 @@
-## Hi there 👋
 
-<!--
-**Ayxan023/Ayxan023** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Aykhan 👋
 
-Here are some ideas to get you started:
+I build things for the web, from full online shops to small browser add-ons and tools that make AI coding assistants work together.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I'm working on**
+
+- 🛍️ **Online perfume shop**: a live store I built end to end, with a React + TypeScript front end, an Express API and a PostgreSQL database, hosted on Railway.
+- 🦊 **Instagram Follower Tracker**: a Firefox / Zen browser add-on in plain JavaScript that keeps track of who follows and unfollows you.
+- 🤖 **AgyBridge**: a PowerShell tool that hands tasks from Claude Code over to Google Antigravity.
+- ✍️ **Handwriting skill**: a Claude skill that writes answers in realistic handwriting.
+- ☕ **Java / Spring Boot / Angular projects** from my 2021 coursework.
+
+**Tools I use**
+
+React · TypeScript · JavaScript · Node.js · Express · PostgreSQL · Java · Spring Boot · Angular · MySQL · PowerShell · Railway
+
+> Most of my projects are private, so they don't show up here.
+
